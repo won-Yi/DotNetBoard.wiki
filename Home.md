@@ -18,8 +18,15 @@
 ![image](https://user-images.githubusercontent.com/96399461/227456187-0724d6bc-f2ef-422d-900a-fd99971b41b7.png)
 
 ### Edit.cshtml
-####게시물 수정
+#### 게시물 수정
 ![image](https://user-images.githubusercontent.com/96399461/227456424-13435a80-03d5-4107-921c-7c27a4b0972e.png)
+
+### 그외
+#### 게시물 카테고리별 나누기와 검색이 가능
+![image](https://user-images.githubusercontent.com/96399461/227457181-2b430dcd-20d7-4cdc-9349-724cd00c8c36.png)
+#### 페이지 네이션 기능
+![image](https://user-images.githubusercontent.com/96399461/227457238-1ed40233-7939-47b9-b2a4-f615f9e73bee.png)
+
 
 
 
