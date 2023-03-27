@@ -28,8 +28,11 @@
 #### 페이지 네이션 기능
 ![image](https://user-images.githubusercontent.com/96399461/227457238-1ed40233-7939-47b9-b2a4-f615f9e73bee.png)
 
-#### 게시글 여러개 삭제
+#### 게시글 여러개 삭제 -> [Fix] 게시물 선택 해제 된 것 제외 삭제
 ![image](https://user-images.githubusercontent.com/96399461/227465956-43149e3e-3422-46b3-a796-bc2fc5e13056.png)
+
+#### 게시글 전체 선택 삭제
+![image](https://user-images.githubusercontent.com/96399461/227854326-65d2563f-3158-4375-a23f-d3f72782d47d.png)
 
 
 
