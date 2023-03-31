@@ -34,6 +34,12 @@
 #### 게시글 전체 선택 삭제
 ![image](https://user-images.githubusercontent.com/96399461/227854326-65d2563f-3158-4375-a23f-d3f72782d47d.png)
 
+#### 에디터 적용
+![image](https://user-images.githubusercontent.com/96399461/229007905-deaeffe1-766f-4478-ae4b-3f3904a023f9.png)
+
+#### 이전글 다음글 넘어가기 기능 추가
+![image](https://user-images.githubusercontent.com/96399461/229008008-c90999b9-b76c-4019-8676-8e3f6b81b010.png)
+
 
 
 
